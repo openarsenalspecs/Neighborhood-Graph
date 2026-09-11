@@ -1,6 +1,8 @@
 # NeighborhoodGraph
+**Where Places Become Interactive.**
+- HTML Mirror:  [https://roxanneardary.com/neighborhood-graph-specification/](https://roxanneardary.com/neighborhood-graph-specification/)  
 
-### Where Places Become Interactive.
+---
 
 NeighborhoodGraph is an AGPL-3.0+ open-source platform for housing intelligence, ownership transparency, digital twins, infrastructure analysis, community memory preservation, cooperative housing management, and AI-powered community intelligence.
 
